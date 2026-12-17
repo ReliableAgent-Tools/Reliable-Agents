@@ -11,6 +11,7 @@ A curated list of open-source tools for improving the reliability of AI agents.
 
 ### Testing and evaluation
 
+- [agentest](https://github.com/srpadmanabhuni/agentest) — Offline, deterministic pytest plugin and CLI that checks what an AI agent actually did from its recorded OpenTelemetry traces, with no LLM judge.
 - [AgentEvals](https://github.com/langchain-ai/agentevals) — LangChain evaluators for agent trajectories, including whether the agent took the right steps and made the right tool calls.
 - [DeepEval](https://github.com/confident-ai/deepeval) — Pytest-style evaluation framework with agent, tool-use, and task-completion metrics.
 - [Giskard](https://github.com/Giskard-AI/giskard) — Testing library that scans LLM applications and agents for quality, robustness, and security issues.
