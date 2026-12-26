@@ -16,6 +16,7 @@ A curated list of open-source tools for improving the reliability of AI agents.
 - [Giskard](https://github.com/Giskard-AI/giskard) — Testing library that scans LLM applications and agents for quality, robustness, and security issues.
 - [Inspect AI](https://github.com/UKGovernmentBEIS/inspect_ai) — Evaluation framework from the UK AI Security Institute for agentic and tool-using tasks.
 - [LangWatch Scenario](https://github.com/langwatch/scenario) — Simulation-based agent testing, where an agent tests another agent across multi-turn scenarios in CI.
+- [NeoMundi Integrations](https://github.com/neomundi-io/neomundi-integrations) — Open-source connectors and examples for measuring model calls in agent and workflow pipelines, with documented evidence levels.
 - [OpenEvals](https://github.com/langchain-ai/openevals) — LangChain's library of ready-made evaluators for LLM applications.
 - [promptfoo](https://github.com/promptfoo/promptfoo) — Test and red-team prompts, agents, and RAG pipelines with declarative test cases.
 - [Ragas](https://github.com/explodinggradients/ragas) — Evaluation toolkit for LLM applications, including retrieval-augmented generation and agent metrics.
